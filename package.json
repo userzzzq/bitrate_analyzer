@@ -1,0 +1,22 @@
+{
+  "name": "bitrate-analyzer",
+  "productName": "码率分析器 Bitrate Analyzer",
+  "version": "1.0.0",
+  "description": "码率分析器 Bitrate Analyzer：拖入视频或音频，用 ffprobe 分析码率（Kbps）并生成可交互的 HTML 报告。",
+  "main": "src/main.js",
+  "author": "Bitrate Analyzer",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/run-electron.js .",
+    "analyze": "node scripts/analyze-cli.js",
+    "package": "node scripts/package.js",
+    "verify:report": "node scripts/run-electron.js scripts/verify-report.js",
+    "test:drop": "node scripts/run-electron.js scripts/e2e-drop.js",
+    "test:ui": "node scripts/run-electron.js scripts/e2e-app.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "^19.0.0",
+    "electron": "^45.0.0"
+  }
+}

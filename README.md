@@ -1,5 +1,9 @@
 # 码率分析器 Bitrate Analyzer
 
+<img width="1122" height="793" alt="PixPin_2027-01-01_11-20-17" src="https://github.com/user-attachments/assets/044ceddf-b755-4dae-86e2-9705368aba88" />
+
+<img width="1257" height="1065" alt="PixPin_2027-01-01_11-20-57" src="https://github.com/user-attachments/assets/14d30015-3d14-405d-86c7-d7717d1e8e9a" />
+
 用 `ffprobe` 逐包读取时间戳与包大小，分析视频/音频的**码率波动**，并在输入文件同级目录生成一份可离线打开、可缩放的交互式 HTML 报告。所有码率数值统一以 **Kbps** 显示（1 Kbps = 1000 bit/s）。
 
 - 输入：任意 ffprobe 能解析的视频或音频（mp4 / mkv / mov / webm / mp3 / flac / wav / aac / ogg ...）
